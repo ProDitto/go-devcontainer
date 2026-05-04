@@ -19,7 +19,7 @@
 		3306
 	],
 	"features": {
-		"ghcr.io/devcontainers/features/node:1": {},
+		"ghcr.io/devcontainers/features/node:2": {},
 		"ghcr.io/cirolosapio/devcontainers-features/alpine-php-composer:0": {},
 		"ghcr.io/cirolosapio/devcontainers-features/alpine-php-pcntl:0": {},
 		"ghcr.io/devcontainers-extra/features/npm-package:1": {}
